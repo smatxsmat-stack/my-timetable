@@ -1,7 +1,14 @@
 {
-  "checkedAt": "2026-11-29",
-  "alerts": [],
-  "changedSources": [],
+  "checkedAt": "2026-11-30",
+  "alerts": [
+    {
+      "source": "fare:nagaden-ticket.html",
+      "reason": "公式運賃資料に変更。旧データを保持し、料金の表示を保留。手動照合が必要です。"
+    }
+  ],
+  "changedSources": [
+    "fare:nagaden-ticket.html"
+  ],
   "updatedRoutes": [],
   "message": "公式資料を取得・確認しました。GitHub Actionsで実行。"
 }

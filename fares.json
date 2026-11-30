@@ -55,7 +55,7 @@
         "shinano-index.html"
       ],
       "validFrom": "2026-03-14",
-      "lastVerified": "2026-11-29",
+      "lastVerified": "2026-11-30",
       "status": "verified",
       "cash": 250,
       "ic": 242,
@@ -70,7 +70,7 @@
       ],
       "validFrom": "2025-12-01",
       "lastVerified": "2026-11-29",
-      "status": "verified",
+      "status": "review_required",
       "cash": 300,
       "ic": null,
       "express": 100,
@@ -84,7 +84,7 @@
         "bus-payment.html"
       ],
       "validFrom": "2025-03-01",
-      "lastVerified": "2026-11-29",
+      "lastVerified": "2026-11-30",
       "status": "verified",
       "cash": 650,
       "ic": null,
@@ -98,7 +98,7 @@
         "bus-payment.html"
       ],
       "validFrom": "2025-03-01",
-      "lastVerified": "2026-11-29",
+      "lastVerified": "2026-11-30",
       "status": "verified",
       "cash": 650,
       "ic": null,
