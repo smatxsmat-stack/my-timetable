@@ -1,0 +1,109 @@
+{
+  "checkedAt": "2026-12-17",
+  "timetables": {
+    "nagaden": "2021-03-13改正PDFと同一。上下各45便（定期普通・A/B特急）。同一列の権堂・長野時刻を抽出し目視照合。指定日運転ののんびり号上下各1便を除外。",
+    "shinano": "2026-03-14改正PDFと同一。三才→長野36便、長野→三才37便。飯山線直通を含む。同一列の発着とピンク色の注1（休日と12/30〜1/3運休）を照合。"
+  },
+  "weekdayDepartures": {
+    "gondo_nagano": [
+      "07:47",
+      "08:41"
+    ],
+    "nagano_gondo": [
+      "07:46",
+      "09:35"
+    ],
+    "sansai_nagano": [
+      "07:42",
+      "09:05"
+    ],
+    "nagano_sansai": [
+      "07:17",
+      "07:58",
+      "08:14",
+      "10:49"
+    ]
+  },
+  "fare": "権堂駅公式運賃表2025-12-01改定の長野行：大人210円。各種乗車券ページ：特急自由席100円、ICはきっぷ購入の決済。季節商品の期間・料金変更は対象区間の普通運賃には影響なし。",
+  "transfer": "長野電鉄公式長野駅案内：JR2階改札から善光寺口・地上・地下道経由。きっぷ購入を含め約15分。安全余裕5分を加算して両方向20分。",
+  "pageChangesReviewed": [
+    {
+      "source": "nagaden-index.html",
+      "oldSha256": "fb9ed720349e0507d8f4cb6f452936c580a9520cc75facd1b3d847e1c36f5fb3",
+      "newSha256": "d83bcf87a2283c20467a363b412c5527159c98f367b6c3261f4e9290ac8e80c5",
+      "review": "サイトロゴのalt/title属性のみ削除。時刻表・運賃表リンクと本文は一致。"
+    },
+    {
+      "source": "bus63.html",
+      "oldSha256": "0f2387a56056ad9eee9db7183fa6de12764b47c60a693823542fdfc43bd34b4f",
+      "newSha256": "edeb430a2b05118781ca2b5e12a58f2292ecf0118effb824584d32d0237ea34c",
+      "review": "翻訳メニューとナビゲーションの余白変更のみ。運賃表・停留所・支払方法本文・資料リンクは一致。"
+    },
+    {
+      "source": "bus64.html",
+      "oldSha256": "abbbc105d767b5b4c288d3f60ef0ef738c73b24bce0fa3dc712e73f2b353f563",
+      "newSha256": "45910c340f3aaf6d7d13e9b2f0389c7572932662130c167f5e0aad77b46351d7",
+      "review": "翻訳メニューとナビゲーションの余白変更のみ。運賃表・停留所・支払方法本文・資料リンクは一致。"
+    },
+    {
+      "source": "bus-index.html",
+      "oldSha256": "5a97a6fd16eacfe378e22e687551c120f204ea76cae6bdc7d46da51c6a79f460",
+      "newSha256": "01cc87849ac0fd0948fe9b4d7de2634d219084b44e61f031a506771cddd929b7",
+      "review": "翻訳メニューとナビゲーションの余白変更のみ。運賃表・停留所・支払方法本文・資料リンクは一致。"
+    },
+    {
+      "source": "bus-payment.html",
+      "oldSha256": "2cc7f06e2c9e8efe3108cd817bb9a1550efe9d9d6dc3338e572042271ac025d5",
+      "newSha256": "7f899482515e8ffeabb968f2fba601a13d3fc325bc9082f760c87a7a9100a69a",
+      "review": "翻訳メニューとナビゲーションの余白変更のみ。運賃表・停留所・支払方法本文・資料リンクは一致。"
+    }
+  ],
+  "original168": "本修正では既存6路線のtimes配列を一切変更していない。",
+  "followupReview": {
+    "checkedAt": "2026-12-19",
+    "changes": [
+      {
+        "source": "evidence/nagaden.html",
+        "oldSha256": "f965f1c2f7d6c9999e194ce83c43ada307183ce3ec2c71ca361df9840a07e326",
+        "newSha256": "f965f1c2f7d6c9999e194ce83c43ada307183ce3ec2c71ca361df9840a07e326",
+        "review": "関連不動産会社へのリンクがHTTPS化。時刻・運賃・長野駅乗換案内は不変。"
+      },
+      {
+        "source": "evidence/fares/nagaden-index.html",
+        "oldSha256": "f965f1c2f7d6c9999e194ce83c43ada307183ce3ec2c71ca361df9840a07e326",
+        "newSha256": "f965f1c2f7d6c9999e194ce83c43ada307183ce3ec2c71ca361df9840a07e326",
+        "review": "関連不動産会社へのリンクがHTTPS化。時刻・運賃・長野駅乗換案内は不変。"
+      },
+      {
+        "source": "evidence/fares/nagaden-ticket.html",
+        "oldSha256": "40b1b070efebad4f6c844b25370aec7b506ea01824e8581de3018953ed596b03",
+        "newSha256": "40b1b070efebad4f6c844b25370aec7b506ea01824e8581de3018953ed596b03",
+        "review": "関連不動産会社へのリンクがHTTPS化。時刻・運賃・長野駅乗換案内は不変。"
+      },
+      {
+        "source": "evidence/fares/bus63.html",
+        "oldSha256": "edeb430a2b05118781ca2b5e12a58f2292ecf0118effb824584d32d0237ea34c",
+        "newSha256": "92428e05393e1dce5dc6575e8ecb7912fa633fdc3bfa9b0d8b42f8d63461d1b6",
+        "review": "別路線（野沢線・中野木島線）のナビゲーション更新のみ。63・64系統対象区間の運賃本文は不変。"
+      },
+      {
+        "source": "evidence/fares/bus64.html",
+        "oldSha256": "45910c340f3aaf6d7d13e9b2f0389c7572932662130c167f5e0aad77b46351d7",
+        "newSha256": "a02a2389d25e5131a8320dddf566ca0a777fe071256592344dff8908f3d186dd",
+        "review": "別路線（野沢線・中野木島線）のナビゲーション更新のみ。63・64系統対象区間の運賃本文は不変。"
+      },
+      {
+        "source": "evidence/fares/bus-index.html",
+        "oldSha256": "01cc87849ac0fd0948fe9b4d7de2634d219084b44e61f031a506771cddd929b7",
+        "newSha256": "b59e6460f2ec1aa1b5a74e9ede36f204c477a898c40b13bfd4fc62a4f192d038",
+        "review": "別路線（野沢線・中野木島線）のナビゲーション更新のみ。63・64系統対象区間の運賃本文は不変。"
+      },
+      {
+        "source": "evidence/nagano-station.html",
+        "oldSha256": "80990cf2430df2c03e8e9213d643d42dec0631f77529aac382b7637f3405e72c",
+        "newSha256": "94deee1e2a15f9a652ea94fc64cde99e4b0e87775db339a5b0685c8bf4fe0f1f",
+        "review": "関連不動産会社へのリンクがHTTPS化。時刻・運賃・長野駅乗換案内は不変。"
+      }
+    ]
+  }
+}

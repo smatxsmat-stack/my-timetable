@@ -1,5 +1,7 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
 const T=require('../core.js'),read=f=>JSON.parse(fs.readFileSync(require('node:path').join(__dirname,'..',f))),db=read('data.json'),cal=read('holidays.json'),fares=read('fares.json'),proof=read('dist/bundle.json').lastServices;
+for(const f of Object.values(fares.groups))f.status='verified';
+for(const r of Object.values(db.routes))r.status='verified';
 const at=(date,time,d=db,p=proof)=>T.lastServices(d,cal,p,{date,time});
 test('cash and IC fares differ, express includes surcharge',()=>{assert.match(T.fareFor(fares,'sansai_nagano',['12:00','12:10','all'],'2026-11-18'),/250円 \/ IC 242円/);assert.match(T.fareFor(fares,'asahi_gondo',['18:31','18:40','all','B特急'],'2026-11-18'),/400円.*300円.*100円/);assert.match(T.fareFor(fares,'gondo_asahi',['12:00','12:10','all'],'2026-11-18'),/300円/)});
 test('unconfirmed stop/payment/custom/future revision never guessed',()=>{assert.match(T.fareFor(fares,'sansai_gondo_bus',['12:00','12:10','all','64','三才駅(県道)'],'2026-11-18'),/未確認/);assert.match(T.fareFor(fares,'sansai_gondo_bus',['12:00','12:10','all','63','三才駅前'],'2026-11-18'),/現金 650円 \/ IC 未確認/);assert.match(T.fareFor(fares,'asahi_gondo',[],'2020-01-01'),/未確認/);assert.match(T.fareFor(fares,'asahi_gondo',[],'2026-11-18',true),/未確認/);const f=structuredClone(fares);f.groups.nagaden.status='review_required';assert.match(T.fareFor(f,'asahi_gondo',[],'2026-11-18'),/未確認/)});

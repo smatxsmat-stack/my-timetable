@@ -44,7 +44,7 @@ jobs:
       - name: Restore last good data after unexpected failure
         if: steps.monitor.outcome != 'success'
         run: |
-          git restore --source=HEAD -- data.json holidays.json source-state.json monitor-status.json fares.json evidence/ dist/
+          git restore --source=HEAD -- data.json holidays.json source-state.json monitor-status.json fares.json connections.json evidence/ dist/
           python - <<'PYCODE'
           import json
           from pathlib import Path
@@ -57,6 +57,11 @@ jobs:
               for item in value.get('groups',value.get('routes',{})).values():
                   item['status']='review_required'
               p.write_text(json.dumps(value,ensure_ascii=False,indent=2))
+          p=Path('connections.json'); value=json.loads(p.read_text())
+          value['policy']['status']='review_required'
+          for segment in value['segments'].values():
+              segment['status']='review_required'
+          p.write_text(json.dumps(value,ensure_ascii=False,indent=2))
           PYCODE
       - name: Build coherent offline application
         run: python build.py
@@ -87,7 +92,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data.json holidays.json source-state.json monitor-status.json fares.json evidence/ dist/
+          git add data.json holidays.json source-state.json monitor-status.json fares.json connections.json evidence/ dist/
           if ! git diff --cached --quiet; then
             git commit -m 'Verify official timetables and publish validated data'
             git push origin HEAD:main

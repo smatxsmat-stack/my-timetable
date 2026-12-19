@@ -46,5 +46,18 @@
     "cash": 650,
     "ic": null,
     "note": "公式運賃表は「三才駅」表記。県道停留所への適用とICの区間別料金は未確認。割引・ポイントを含まない大人片道運賃。"
+  },
+  "nagaden_short": {
+    "label": "長野電鉄 権堂―長野",
+    "sourceIds": [
+      "nagaden.pdf",
+      "nagaden-index.html",
+      "nagaden-ticket.html"
+    ],
+    "validFrom": "2025-12-01",
+    "cash": 210,
+    "ic": null,
+    "express": 100,
+    "note": "大人片道210円。特急自由席は100円を加算。IC決済によるきっぷ購入とIC直接乗車は異なります。"
   }
 }

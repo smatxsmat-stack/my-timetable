@@ -1,7 +1,7 @@
 {
   "shinano_page": {
     "url": "https://www.shinanorailway.co.jp/rail-info/time-table/",
-    "sha256": "d9905273d736b6093b949fdde11f3b62f938376d4188dfa317dc2c6b7ea78a91",
+    "sha256": "8a2fef8a5fc23edb3ed2838e78521f4d21a53a0a63b5b60c986562392610adf6",
     "lastChecked": "2026-11-16"
   },
   "shinano_pdf": {
@@ -11,7 +11,7 @@
   },
   "nagaden_page": {
     "url": "https://www.nagaden-net.co.jp/info/timetable/",
-    "sha256": "e682b2bcb9f149b6e2b3bbaeacefbca5cf341251e40fd905ee4a06fd1dc291c8",
+    "sha256": "d88513a209be37652b2dba77b32baa332b3c7ac8b40b78c9f9dd5e128052b5d6",
     "lastChecked": "2026-11-16"
   },
   "nagaden_pdf": {

@@ -5,7 +5,11 @@ ROOT=Path(__file__).resolve().parent
 DIST=ROOT/'dist'
 def build():
  DIST.mkdir(exist_ok=True)
- package={k:json.loads((ROOT/f).read_text()) for k,f in [('data','data.json'),('holidays','holidays.json'),('status','monitor-status.json'),('fares','fares.json'),('lastServices','last-services.json')]}
+ package={k:json.loads((ROOT/f).read_text()) for k,f in [('data','data.json'),('holidays','holidays.json'),('status','monitor-status.json'),('fares','fares.json'),('lastServices','last-services.json'),('connections','connections.json')]}
+ import sys
+ sys.path.insert(0,str(ROOT/'tools'))
+ from connection_monitor import verify_saved
+ package['connections']=verify_saved(ROOT,package['connections'])
  for key,proof in package['lastServices']['rail'].items():
   filename='shinano.pdf' if key in ('sansai_nagano','nagano_sansai') else 'nagaden.pdf'
   proof['verified']=hashlib.sha256((ROOT/'evidence'/filename).read_bytes()).hexdigest()==proof['sourceSha256']
@@ -24,7 +28,7 @@ def build():
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('mytt-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin)return;
-if(u.pathname.endsWith('/bundle.json')){e.respondWith(fetch(e.request).then(async r=>{if(!r.ok)throw Error('HTTP');const clone=r.clone();const v=await clone.json();if(v.data?.schemaVersion!==3||!v.holidays?.days||!v.status)throw Error('schema');const c=await caches.open(CACHE);await c.put(e.request,r.clone());return r}).catch(async()=>{const r=await caches.match(e.request);if(!r)return Response.error();const h=new Headers(r.headers);h.set('X-Timetable-Offline','1');return new Response(await r.arrayBuffer(),{status:r.status,headers:h})}));return;}
+if(u.pathname.endsWith('/bundle.json')){e.respondWith(fetch(e.request).then(async r=>{if(!r.ok)throw Error('HTTP');const clone=r.clone();const v=await clone.json();if(v.data?.schemaVersion!==3||!v.holidays?.days||!v.status||v.connections?.schemaVersion!==1||v.connections?.policy?.minimumMinutes!==20)throw Error('schema');const c=await caches.open(CACHE);await c.put(e.request,r.clone());return r}).catch(async()=>{const r=await caches.match(e.request);if(!r)return Response.error();const h=new Headers(r.headers);h.set('X-Timetable-Offline','1');return new Response(await r.arrayBuffer(),{status:r.status,headers:h})}));return;}
 e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)));});
 '''.replace('__VERSION__',digest).replace('__ASSETS__',json.dumps(assets))
  (DIST/'sw.js').write_text(sw)

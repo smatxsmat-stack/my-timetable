@@ -142,9 +142,16 @@ def run(root=ROOT,fixture=None,today=None):
    farefetch=lambda url:(fixture/'fares'/fareurls[url]).read_bytes()
   faredata,fa,fc,fo=check(root,farefetch,today)
   alerts.extend(fa);changes.extend(fc);observed.update(fo)
- status={'checkedAt':today,'alerts':alerts,'changedSources':changes,'updatedRoutes':[x['route'] for x in diff],'message':'公式資料を取得・確認しました。'+('GitHub Actionsで実行。' if os.environ.get('GITHUB_ACTIONS')=='true' else '定期監視はGitHubでの設定が必要です。')}
+ connectiondata=None
+ if (root/'connections.json').exists():
+  from connection_monitor import check as check_connections
+  stationfetch=(lambda url:(fixture/'nagano-station.html').read_bytes()) if fixture else fetch
+  connectiondata,ca,cc,co=check_connections(root,stationfetch,today,raw,errors,nextdata)
+  alerts.extend(ca);changes.extend(cc);observed.update(co)
+ status={'checkedAt':today,'alerts':alerts,'changedSources':changes,'updatedRoutes':[x['route'] for x in diff],'message':'公式資料を取得・確認しました。'+('GitHub Actionsで実行。' if os.environ.get('GITHUB_ACTIONS')=='true' else 'ローカル環境で実行。GitHub Actionsの実行結果はリポジトリで確認してください。')}
  # All validation finishes before publishing any file. CI deploys these in one commit.
  write(report/'comparison.json',{'date':today,'sourceChanges':changes,'timeDiff':diff,'alerts':alerts,'observed':observed})
+ if connectiondata is not None:write(root/'connections.json',connectiondata)
  if faredata is not None:write(root/'fares.json',faredata)
  write(root/'data.json',nextdata);write(root/'source-state.json',state);write(root/'holidays.json',cal);write(root/'monitor-status.json',status)
  for k,v in state.items():

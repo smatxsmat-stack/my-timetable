@@ -9,6 +9,7 @@ class MonitorTests(unittest.TestCase):
   shutil.copytree(ROOT/'tests/fixtures',self.root,dirs_exist_ok=True)
   self.fixtures=Path(self.tmp.name)/'fixtures';shutil.copytree(ROOT/'tests/fixtures/evidence',self.fixtures)
   shutil.copytree(ROOT/'evidence/fares',self.fixtures/'fares')
+  shutil.copyfile(ROOT/'evidence/nagano-station.html',self.fixtures/'nagano-station.html')
  def tearDown(self):self.tmp.cleanup()
  def go(self):
   with contextlib.redirect_stdout(io.StringIO()):return run(self.root,self.fixtures,'2026-11-16')

@@ -19,32 +19,32 @@
     "nagaden-index.html": {
       "url": "https://www.nagaden-net.co.jp/info/timetable/",
       "file": "nagaden-index.html",
-      "sha256": "fb9ed720349e0507d8f4cb6f452936c580a9520cc75facd1b3d847e1c36f5fb3"
+      "sha256": "f965f1c2f7d6c9999e194ce83c43ada307183ce3ec2c71ca361df9840a07e326"
     },
     "nagaden-ticket.html": {
       "url": "https://www.nagaden-net.co.jp/info/ticket",
       "file": "nagaden-ticket.html",
-      "sha256": "f5eb55915170d14bdb104d8f63db693629fc598bc066be35fc36b4e68ea2702c"
+      "sha256": "40b1b070efebad4f6c844b25370aec7b506ea01824e8581de3018953ed596b03"
     },
     "bus63.html": {
       "url": "https://www.nagadenbus.co.jp/local/fare/bus-stop.php?bs=5&route=NGN02-1",
       "file": "bus63.html",
-      "sha256": "0f2387a56056ad9eee9db7183fa6de12764b47c60a693823542fdfc43bd34b4f"
+      "sha256": "92428e05393e1dce5dc6575e8ecb7912fa633fdc3bfa9b0d8b42f8d63461d1b6"
     },
     "bus64.html": {
       "url": "https://www.nagadenbus.co.jp/local/fare/bus-stop.php?bs=5&route=NGN04",
       "file": "bus64.html",
-      "sha256": "abbbc105d767b5b4c288d3f60ef0ef738c73b24bce0fa3dc712e73f2b353f563"
+      "sha256": "a02a2389d25e5131a8320dddf566ca0a777fe071256592344dff8908f3d186dd"
     },
     "bus-index.html": {
       "url": "https://www.nagadenbus.co.jp/local/fare/",
       "file": "bus-index.html",
-      "sha256": "5a97a6fd16eacfe378e22e687551c120f204ea76cae6bdc7d46da51c6a79f460"
+      "sha256": "b59e6460f2ec1aa1b5a74e9ede36f204c477a898c40b13bfd4fc62a4f192d038"
     },
     "bus-payment.html": {
       "url": "https://www.nagadenbus.co.jp/guide/ride/",
       "file": "bus-payment.html",
-      "sha256": "2cc7f06e2c9e8efe3108cd817bb9a1550efe9d9d6dc3338e572042271ac025d5"
+      "sha256": "7f899482515e8ffeabb968f2fba601a13d3fc325bc9082f760c87a7a9100a69a"
     }
   },
   "groups": {
@@ -55,7 +55,7 @@
         "shinano-index.html"
       ],
       "validFrom": "2026-03-14",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-19",
       "status": "verified",
       "cash": 250,
       "ic": 242,
@@ -69,8 +69,8 @@
         "nagaden-ticket.html"
       ],
       "validFrom": "2025-12-01",
-      "lastVerified": "2026-11-29",
-      "status": "review_required",
+      "lastVerified": "2026-12-19",
+      "status": "verified",
       "cash": 300,
       "ic": null,
       "express": 100,
@@ -84,7 +84,7 @@
         "bus-payment.html"
       ],
       "validFrom": "2025-03-01",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-19",
       "status": "verified",
       "cash": 650,
       "ic": null,
@@ -98,11 +98,26 @@
         "bus-payment.html"
       ],
       "validFrom": "2025-03-01",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-19",
       "status": "verified",
       "cash": 650,
       "ic": null,
       "note": "公式運賃表は「三才駅」表記。県道停留所への適用とICの区間別料金は未確認。割引・ポイントを含まない大人片道運賃。"
+    },
+    "nagaden_short": {
+      "label": "長野電鉄 権堂―長野",
+      "sourceIds": [
+        "nagaden.pdf",
+        "nagaden-index.html",
+        "nagaden-ticket.html"
+      ],
+      "validFrom": "2025-12-01",
+      "lastVerified": "2026-12-19",
+      "status": "verified",
+      "cash": 210,
+      "ic": null,
+      "express": 100,
+      "note": "大人片道210円。特急自由席は100円を加算。IC決済によるきっぷ購入とIC直接乗車は異なります。"
     }
   }
 }

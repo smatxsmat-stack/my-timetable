@@ -30,7 +30,6 @@ autoControls: true,
 });
 </script>
 <script type="text/javascript" src="/common/js/jquery.sidr.min.js"></script>
-<script src="http://transer.com/atasp/pagetrans2/crosslanguage-translate.php?clientid=aaf" type="text/javascript"></script> 
 <script>
   (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
   (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
@@ -74,17 +73,16 @@ autoControls: true,
         </nav>
       </div>
       <div class="right">
-        <div class="crosslanguage">
-          <ul class="clearfix">
-            <li><a class="crosslanguage-translate-org" href="#">日本語</a></li>
-            <li><a href="http://www.nagadenbus.co.jp.e.aaf.hp.transer.com/">ENGLISH</a></li>
-            <li><a href="http://www.nagadenbus.co.jp.k.aaf.hp.transer.com/">한국</a></li>
-            <li><a href="http://www.nagadenbus.co.jp.t.aaf.hp.transer.com/">繁体</a></li>
-            <li><a href="http://www.nagadenbus.co.jp.c.aaf.hp.transer.com/">簡体</a></li>
+        <div class="translation" id="msta_langArea">
+          <ul>
+            <li id="msta_lang_ja">日本語</li>
+            <li id="msta_lang_en">ENGLISH</li>
+            <li id="msta_lang_ko">한국</li>
+            <li id="msta_lang_tw">繁体</li>
+            <li id="msta_lang_zh">簡体</li>
           </ul>
         </div>
-        <!--多言語公開時にmargin-top:30pxを消す-->
-        <div class="subNavi" style="margin-top:30px;">
+        <div class="subNavi">
           <nav>
             <ul class="clearfix">
               <li class="top"><a href="/">ホーム</a></li>
@@ -428,11 +426,10 @@ autoControls: true,
             </p>
           </button>
           <ul class="first">
-            <li><a href="/local/diagram/route.php?route=IYM01"><span>野沢線</span></a></li>
-            <li><a href="/local/diagram/route.php?route=IYM02"><span>小境線</span></a></li>
+                        <li><a href="/local/diagram/route.php?route=IYM02"><span>小境線</span></a></li>
             <li><a href="/local/diagram/route.php?route=IYM03"><span>温井線</span></a></li>
             <li><a href="/local/diagram/route.php?route=NKN07"><span>合庁線</span></a></li>
-            <li><a href="/local/diagram/route.php?route=IYM04"><span>中野木島線</span></a></li>
+            <li><a href="/local/diagram/route.php?route=IYM04"><span>中野野沢線</span></a></li>
           </ul>
         </li>
         <li class="close">
