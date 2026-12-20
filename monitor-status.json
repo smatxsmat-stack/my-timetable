@@ -1,6 +1,63 @@
 {
-  "checkedAt": "2026-12-19",
-  "alerts": [],
+  "checkedAt": "2026-12-20",
+  "alerts": [
+    {
+      "source": "shinano_page",
+      "reason": "取得・形式確認失敗: <urlopen error timed out>"
+    },
+    {
+      "source": "shinano_pdf",
+      "reason": "取得・形式確認失敗: <urlopen error timed out>"
+    },
+    {
+      "source": "bus63",
+      "reason": "取得・形式確認失敗: <urlopen error timed out>"
+    },
+    {
+      "source": "bus64",
+      "reason": "取得・形式確認失敗: <urlopen error timed out>"
+    },
+    {
+      "source": "shinano",
+      "reason": "公式PDFまたは案内ページの変更・取得失敗。既存時刻を維持し、手動で全列と注記を再検証してください。"
+    },
+    {
+      "source": "bus",
+      "reason": "両系統の取得が必要です"
+    },
+    {
+      "source": "fare:shinano.pdf",
+      "reason": "運賃の取得・比較失敗。旧データを保持し料金表示を保留: <urlopen error timed out>"
+    },
+    {
+      "source": "fare:shinano-index.html",
+      "reason": "運賃の取得・比較失敗。旧データを保持し料金表示を保留: <urlopen error timed out>"
+    },
+    {
+      "source": "fare:bus63.html",
+      "reason": "運賃の取得・比較失敗。旧データを保持し料金表示を保留: <urlopen error timed out>"
+    },
+    {
+      "source": "fare:bus64.html",
+      "reason": "運賃の取得・比較失敗。旧データを保持し料金表示を保留: <urlopen error timed out>"
+    },
+    {
+      "source": "fare:bus-index.html",
+      "reason": "運賃の取得・比較失敗。旧データを保持し料金表示を保留: <urlopen error timed out>"
+    },
+    {
+      "source": "fare:bus-payment.html",
+      "reason": "運賃の取得・比較失敗。旧データを保持し料金表示を保留: <urlopen error timed out>"
+    },
+    {
+      "source": "connection:sansai_nagano",
+      "reason": "接続用の公式時刻・運転日を検証できません。旧データを維持し、この区間を使う乗換表示を保留します。"
+    },
+    {
+      "source": "connection:nagano_sansai",
+      "reason": "接続用の公式時刻・運転日を検証できません。旧データを維持し、この区間を使う乗換表示を保留します。"
+    }
+  ],
   "changedSources": [],
   "updatedRoutes": [],
   "message": "公式資料を取得・確認しました。GitHub Actionsで実行。"

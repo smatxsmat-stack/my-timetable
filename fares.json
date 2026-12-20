@@ -56,7 +56,7 @@
       ],
       "validFrom": "2026-03-14",
       "lastVerified": "2026-12-19",
-      "status": "verified",
+      "status": "review_required",
       "cash": 250,
       "ic": 242,
       "note": "大人片道普通運賃。きっぷとICで運賃が異なります。"
@@ -69,7 +69,7 @@
         "nagaden-ticket.html"
       ],
       "validFrom": "2025-12-01",
-      "lastVerified": "2026-12-19",
+      "lastVerified": "2026-12-20",
       "status": "verified",
       "cash": 300,
       "ic": null,
@@ -85,7 +85,7 @@
       ],
       "validFrom": "2025-03-01",
       "lastVerified": "2026-12-19",
-      "status": "verified",
+      "status": "review_required",
       "cash": 650,
       "ic": null,
       "note": "公式運賃表は「三才駅」表記。県道停留所への適用とICの区間別料金は未確認。割引・ポイントを含まない大人片道運賃。"
@@ -99,7 +99,7 @@
       ],
       "validFrom": "2025-03-01",
       "lastVerified": "2026-12-19",
-      "status": "verified",
+      "status": "review_required",
       "cash": 650,
       "ic": null,
       "note": "公式運賃表は「三才駅」表記。県道停留所への適用とICの区間別料金は未確認。割引・ポイントを含まない大人片道運賃。"
@@ -112,7 +112,7 @@
         "nagaden-ticket.html"
       ],
       "validFrom": "2025-12-01",
-      "lastVerified": "2026-12-19",
+      "lastVerified": "2026-12-20",
       "status": "verified",
       "cash": 210,
       "ic": null,
