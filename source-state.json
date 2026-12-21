@@ -12,12 +12,12 @@
   "nagaden_page": {
     "url": "https://www.nagaden-net.co.jp/info/timetable/",
     "sha256": "d88513a209be37652b2dba77b32baa332b3c7ac8b40b78c9f9dd5e128052b5d6",
-    "lastChecked": "2026-12-20"
+    "lastChecked": "2026-12-21"
   },
   "nagaden_pdf": {
     "url": "https://www.nagaden-net.co.jp/hubfs/ikoku20210313-01-1.pdf?hsLang=ja",
     "sha256": "555e2cafcad97066bb4e216e49d4e3ffe3ed1f5becc6d0bb972fda8c87bd75a1",
-    "lastChecked": "2026-12-20"
+    "lastChecked": "2026-12-21"
   },
   "bus63": {
     "url": "https://www.nagadenbus.co.jp/local/diagram/diagram_p.php?route=NGN02",
@@ -34,6 +34,6 @@
   "holidays": {
     "url": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv",
     "sha256": "cec37a743c96995cdb9cb52b685c9003634682a9b0e1a640a6b9b96881fe964a",
-    "lastChecked": "2026-12-20"
+    "lastChecked": "2026-12-21"
   }
 }
