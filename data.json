@@ -8,7 +8,7 @@
       "from": "三才駅",
       "to": "長野駅",
       "type": "rail",
-      "status": "verified",
+      "status": "review_required",
       "validFrom": "2026-03-14",
       "url": "https://www.shinanorailway.co.jp/rail-info/time-table/",
       "times": [
@@ -178,7 +178,7 @@
       "from": "長野駅",
       "to": "三才駅",
       "type": "rail",
-      "status": "verified",
+      "status": "review_required",
       "validFrom": "2026-03-14",
       "url": "https://www.shinanorailway.co.jp/rail-info/time-table/",
       "times": [
@@ -548,7 +548,7 @@
       ],
       "validFrom": "2021-03-13",
       "note": "平日限定便は12/30～1/3も運休。特急は別途特急券が必要です。",
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-23",
       "coverage": "登録便を検証済み。全便・臨時便の網羅は保証しません。",
       "weekdayExcludedMonthDays": [
         "12-30",
@@ -771,7 +771,7 @@
       ],
       "validFrom": "2021-03-13",
       "note": "平日限定便は12/30～1/3も運休。特急は別途特急券が必要です。",
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-23",
       "coverage": "登録便を検証済み。全便・臨時便の網羅は保証しません。",
       "weekdayExcludedMonthDays": [
         "12-30",
@@ -790,7 +790,7 @@
       "from": "三才駅付近",
       "to": "権堂バス停",
       "type": "bus",
-      "status": "verified",
+      "status": "review_required",
       "validFrom": "2026-03-30",
       "url": "https://www.nagadenbus.co.jp/local/diagram/diagram_p.php?route=NGN02",
       "url2": "https://www.nagadenbus.co.jp/local/diagram/diagram_p.php?route=NGN04",
@@ -929,7 +929,7 @@
       "from": "権堂バス停",
       "to": "三才駅付近",
       "type": "bus",
-      "status": "verified",
+      "status": "review_required",
       "validFrom": "2026-03-30",
       "url": "https://www.nagadenbus.co.jp/local/diagram/diagram_p.php?route=NGN02",
       "url2": "https://www.nagadenbus.co.jp/local/diagram/diagram_p.php?route=NGN04",
