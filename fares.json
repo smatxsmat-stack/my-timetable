@@ -55,7 +55,7 @@
         "shinano-index.html"
       ],
       "validFrom": "2026-03-14",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-25",
       "status": "verified",
       "cash": 250,
       "ic": 242,
@@ -84,7 +84,7 @@
         "bus-payment.html"
       ],
       "validFrom": "2025-03-01",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-25",
       "status": "verified",
       "cash": 650,
       "ic": null,
@@ -98,7 +98,7 @@
         "bus-payment.html"
       ],
       "validFrom": "2025-03-01",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-25",
       "status": "verified",
       "cash": 650,
       "ic": null,
