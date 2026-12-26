@@ -5,7 +5,7 @@
     "officialMinutes": 15,
     "bufferMinutes": 5,
     "status": "verified",
-    "lastVerified": "2026-12-25",
+    "lastVerified": "2026-12-26",
     "url": "https://www.nagaden-net.co.jp/info/station/nagano",
     "sourceSha256": "94deee1e2a15f9a652ea94fc64cde99e4b0e87775db339a5b0685c8bf4fe0f1f",
     "note": "長電地下駅とJR側改札を駅外経由で移動。公式目安約15分（きっぷ購入含む）に5分の余裕を加え、両方向20分以上。エレベーター利用・混雑時は更に余裕を。遅延を反映する接続保証ではありません。"
@@ -202,7 +202,7 @@
         ]
       ],
       "note": "平日限定便は12/30～1/3も運休。特急は別途特急券が必要です。",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-26",
       "coverage": "公式PDFの三才・長野両駅に時刻のある全定期便。飯山線直通を含む。",
       "weekdayExcludedMonthDays": [
         "12-30",
@@ -412,7 +412,7 @@
         ]
       ],
       "note": "平日限定便は12/30～1/3も運休。特急は別途特急券が必要です。",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-26",
       "coverage": "公式PDFの三才・長野両駅に時刻のある全定期便。飯山線直通を含む。",
       "weekdayExcludedMonthDays": [
         "12-30",
@@ -433,7 +433,7 @@
       "type": "rail",
       "status": "verified",
       "validFrom": "2021-03-13",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-26",
       "sourceIds": [
         "nagaden_page",
         "nagaden_pdf"
@@ -692,7 +692,7 @@
       "type": "rail",
       "status": "verified",
       "validFrom": "2021-03-13",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-26",
       "sourceIds": [
         "nagaden_page",
         "nagaden_pdf"
